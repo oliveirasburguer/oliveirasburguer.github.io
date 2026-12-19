@@ -105,6 +105,12 @@ footer .wm{font-size:clamp(2.5rem,13vw,11rem);white-space:normal;line-height:.95
 .blob{inset:2% -6% 2% 4%}
 .hero__img{width:112%;margin-left:0;margin-right:-12%;max-width:none}
 }
+/* MENU MOBILE: backdrop-filter/transform no .nav prendiam o overlay fixed dentro da barra */
+@media(max-width:899px){
+.nav.open{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;transform:none!important;background:transparent!important;filter:none!important}
+.nav ul{height:100vh;height:100dvh;width:100vw;padding:90px 5vw 40px;box-sizing:border-box;overflow-y:auto;z-index:99}
+.nav ul a{font-size:clamp(2rem,10vw,3rem)}
+}
 </style>
 </head>
 <body>
